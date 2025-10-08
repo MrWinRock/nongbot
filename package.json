@@ -1,0 +1,32 @@
+{
+  "name": "nongbot",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun run src/index.ts",
+    "register": "bun run scripts/register.ts",
+    "start": "bun run src/index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "^24.7.0",
+    "tsx": "^4.20.6"
+  },
+  "peerDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@discordjs/opus": "^0.10.0",
+    "@discordjs/voice": "^0.19.0",
+    "@distube/ytdl-core": "^4.16.12",
+    "@snazzah/davey": "^0.1.7",
+    "discord.js": "^14.22.1",
+    "dotenv": "^17.2.3",
+    "ffmpeg-static": "^5.2.0",
+    "play-dl": "^1.9.7",
+    "youtubei.js": "^15.1.1",
+    "yt-dlp-exec": "^1.0.2",
+    "ytdl-core": "^4.11.5"
+  }
+}

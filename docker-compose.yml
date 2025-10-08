@@ -1,0 +1,14 @@
+version: "3.9"
+services:
+  nongbot:
+    build: .
+    image: nongbot:local
+    restart: unless-stopped
+    env_file:
+      - .env.docker
+    environment:
+      # Provide your token via environment or .env file
+      # Optional: pass TZ
+      - TZ=${TZ:-UTC}
+    # No ports required for Discord bot; network egress only
+    # If you need to persist anything later, add a volume here
